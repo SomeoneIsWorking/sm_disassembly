@@ -5427,6 +5427,8 @@ GameState_1E_22_25_Intro_CeresGoesBoom_SamusGoesToZebes_8B:
     PLB                                                                  ;8BA35E;
     REP #$30                                                             ;8BA35F;
     PEA.W .manualReturn-1                                                ;8BA361;
+
+  .dispatch:
     JMP.W (CinematicFunction)                                            ;8BA364;
 
   .manualReturn:

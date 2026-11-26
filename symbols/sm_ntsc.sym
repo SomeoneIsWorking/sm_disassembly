@@ -22140,6 +22140,7 @@
 8B:A34B Mode7TransferData_TitleSequenceBabyMetroid_2
 8B:A355 Mode7Object_TitleSequenceBabyMetroid
 8B:A35B GameState_1E_22_25_Intro_CeresGoesBoom_SamusGoesToZebes_8B
+8B:A364 GameState_1E_22_25_Intro_CeresGoesBoom_SamusGoesToZebes_8B_dispatch
 8B:A367 GameState_1E_22_25_Intro_CeresGoesBoom_SamusGoesToZebes_8B_manualReturn
 8B:A38F RTS_8BA38F
 8B:A390 RTS_8BA390
