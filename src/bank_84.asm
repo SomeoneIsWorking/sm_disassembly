@@ -2473,6 +2473,8 @@ DrawPLM:
     AND.W #$000F                                                         ;848E61;
     ORA.W #$4000                                                         ;848E64;
     STA.W $4202                                                          ;848E67;
+
+  .tilemapColumn:
     LDA.B DP_Temp18                                                      ;848E6A;
     AND.W #$001F                                                         ;848E6C;
     CMP.W #$0010                                                         ;848E6F;
@@ -2958,6 +2960,8 @@ Calculate_PLMDrawTilemap_VRAMDestination:
     AND.W #$000F                                                         ;8491DE;
     ORA.W #$4000                                                         ;8491E1;
     STA.W $4202                                                          ;8491E4;
+
+  .tilemapColumn:
     LDA.B DP_Temp18                                                      ;8491E7;
     AND.W #$001F                                                         ;8491E9;
     CMP.W #$0010                                                         ;8491EC;

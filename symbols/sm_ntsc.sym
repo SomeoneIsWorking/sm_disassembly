@@ -16100,6 +16100,7 @@
 84:8E2F DrawPLM_return8E2F
 84:8E4F DrawPLM_pullXreturn
 84:8E50 DrawPLM_return8E50
+84:8E6A DrawPLM_tilemapColumn
 84:8E8C DrawPLM_greaterThan10h
 84:8F2C DrawPLM_return8F2C
 84:8F2F DrawPLM_horizOneScreen
@@ -16125,6 +16126,7 @@
 84:91B9 DrawPLM_incY
 84:91CF DrawPLM_setHighByte
 84:91DC Calculate_PLMDrawTilemap_VRAMDestination
+84:91E7 Calculate_PLMDrawTilemap_VRAMDestination_tilemapColumn
 84:9209 Calculate_PLMDrawTilemap_VRAMDestination_greaterThanF
 84:921F Calculate_PLMDrawTilemap_VRAMDestination_fallthrough
 84:9220 PartiallySetupVRAMWriteTableEntries_SingleScrnPLMDrawTilemap
