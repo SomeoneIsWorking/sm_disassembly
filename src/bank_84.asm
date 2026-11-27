@@ -425,6 +425,8 @@ Spawn_Hardcoded_PLM:
     STA.W $4203                                                          ;848407;
     LDY.W #$0001                                                         ;84840A;
     LDA.B ($06,S),Y                                                      ;84840D;
+
+  .gotX:
     REP #$20                                                             ;84840F;
     AND.W #$00FF                                                         ;848411;
     CLC                                                                  ;848414;
@@ -511,6 +513,8 @@ Spawn_Room_PLM:
     LDA.W RoomWidthBlocks                                                ;84848B;
     STA.W $4203                                                          ;84848E;
     LDA.L PLMPopulations_X,X                                             ;848491;
+
+  .blockX:
     REP #$20                                                             ;848495;
     AND.W #$00FF                                                         ;848497;
     CLC                                                                  ;84849A;

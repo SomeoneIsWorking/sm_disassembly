@@ -1206,6 +1206,8 @@ Initialise_Enemies:
     LDA.L EnemyPopulations_ID,X                                          ;A08B26;
     STA.W Enemy.ID,Y                                                     ;A08B2A;
     LDA.L EnemyPopulations_XPosition,X                                   ;A08B2D;
+
+  .storeX:
     STA.W Enemy.XPosition,Y                                              ;A08B31;
     LDA.L EnemyPopulations_YPosition,X                                   ;A08B34;
     STA.W Enemy.YPosition,Y                                              ;A08B38;

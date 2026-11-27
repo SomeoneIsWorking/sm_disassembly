@@ -18003,6 +18003,8 @@ Respawn_Enemy:
     LDA.L EnemyPopulations_ID,X                                          ;86F27B;
     STA.W Enemy.ID,Y                                                     ;86F27F;
     LDA.L EnemyPopulations_XPosition,X                                   ;86F282;
+
+  .storeX:
     STA.W Enemy.XPosition,Y                                              ;86F286;
     LDA.L EnemyPopulations_YPosition,X                                   ;86F289;
     STA.W Enemy.YPosition,Y                                              ;86F28D;

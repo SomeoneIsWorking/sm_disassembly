@@ -3511,6 +3511,7 @@
 80:B437 Tilemap_FailedRegionCheck
 80:BC37 Tilemap_FailedSRAMMappingCheck
 80:C437 LoadFromLoadStation
+80:C49C LoadFromLoadStation_positioned
 80:C4B5 LoadStationListPointers
 80:C4C5 LoadStations_Crateria
 80:C5CF LoadStations_Brinstar
@@ -4885,6 +4886,7 @@
 82:DE5F Load_Door_Header_vertical
 82:DE62 Load_Door_Header_positive
 82:DE6F Load_Room_Header
+82:DEA1 Load_Room_Header_storeWidth
 82:DEF2 Load_State_Header
 82:DF69 WaitUntilTheEndOfAVBlank_and_Enable_H_V_CounterInterrupts
 82:DF7C WaitUntilTheEndOfAVBlank_and_Enable_H_V_CounterInterrupts_return
@@ -5003,6 +5005,7 @@
 82:E8EB Spawn_Door_Closing_PLM
 82:E919 Spawn_Door_Closing_PLM_return
 82:E91C CheckIfColoredDoorcapWasSpawned_SwitchDoorPLMInstruction
+82:E933 CheckIfColoredDoorcapWasSpawned_SwitchDoorPLMInstruction_capX
 82:E941 CheckIfColoredDoorcapWasSpawned_SwitchDoorPLMInstruction_loop
 82:E94A CheckIfColoredDoorcapWasSpawned_SwitchDoorPLMInstruction_noColoredDoor
 82:E94C CheckIfColoredDoorcapWasSpawned_SwitchDoorPLMInstruction_found
@@ -5020,6 +5023,7 @@
 82:EA66 LoadLibraryBackgroundLP_8_TransferVRAM_and_SetBG3TilesAddr
 82:EA73 Load_Level_Scroll_and_CRE_Data
 82:EB0F Load_Level_Scroll_and_CRE_Data_inCeres
+82:EB20 Load_Level_Scroll_and_CRE_Data_scrolls
 82:EB3D Load_Level_Scroll_and_CRE_Data_presetScrolls
 82:EB4D Load_Level_Scroll_and_CRE_Data_loop
 82:EB69 Load_Level_Scroll_and_CRE_Data_return
@@ -15945,10 +15949,12 @@
 84:83D7 Spawn_Hardcoded_PLM
 84:83DF Spawn_Hardcoded_PLM_loop
 84:83F5 Spawn_Hardcoded_PLM_found
+84:840F Spawn_Hardcoded_PLM_gotX
 84:8469 Spawn_Hardcoded_PLM_return
 84:846A Spawn_Room_PLM
 84:8473 Spawn_Room_PLM_loop
 84:8482 Spawn_Room_PLM_found
+84:8495 Spawn_Room_PLM_blockX
 84:84E6 Spawn_Room_PLM_return
 84:84E7 Spawn_PLM_to_CurrentBlockIndex
 84:84F0 Spawn_PLM_to_CurrentBlockIndex_loop
@@ -20785,6 +20791,7 @@
 86:F250 Random_Drop_Routine_return
 86:F25E Random_Drop_Routine_drops
 86:F264 Respawn_Enemy
+86:F286 Respawn_Enemy_storeX
 86:F327 Respawn_Enemy_executeEnemyInitAI
 86:F337 EnemyProjectile_EnemyDeathPickup
 86:F337 EnemyProjectile_EnemyDeathPickup_initialAI
@@ -35685,6 +35692,7 @@
 8F:E88F Execute_Room_Setup_ASM
 8F:E8A0 Execute_Room_Setup_ASM_return
 8F:E8A3 Execute_Door_ASM
+8F:E8B7 Execute_Door_ASM_jump
 8F:E8BA Execute_Door_ASM_return
 8F:E8BD Execute_Room_Main_ASM
 8F:E8CC Execute_Room_Main_ASM_return
@@ -42672,6 +42680,7 @@ A0:8AA9 Initialise_Enemies_loopExtraEnemyRAM
 A0:8AC8 Initialise_Enemies_loopExtraEnemyProjectileRAM
 A0:8AD6 Initialise_Enemies_loopEnemyProjectileKilledEnemyIndices
 A0:8AF3 Initialise_Enemies_loop
+A0:8B31 Initialise_Enemies_storeX
 A0:8BB7 Initialise_Enemies_noInstructions
 A0:8BCF Initialise_Enemies_endOfList
 A0:8BE6 Initialise_Enemies_return
@@ -58843,6 +58852,7 @@ AA:C82C Function_Torizo_Movement_Jumping_Falling
 AA:C85F Function_Torizo_Movement_Jumping_Falling_collision
 AA:C87F InitAI_Torizo
 AA:C895 InitAI_Torizo_notDead
+AA:C8E0 InitAI_Torizo_storeX
 AA:C8F5 InitAI_Torizo_loopTargetPalettes
 AA:C914 InitAI_Torizo_GTCode
 AA:C95D InitAI_Torizo_return
@@ -61116,6 +61126,7 @@ B3:E6AA Function_EtecoonEscape_RunningAroundAimlessly_greaterThan0
 B3:E6BF Function_EtecoonEscape_RunningAroundAimlessly_noCollision
 B3:E6CB InitAI_EtecoonEscape
 B3:E6E1 InitAI_EtecoonEscape_notEscaped
+B3:E6FC InitAI_EtecoonEscape_storeX
 B3:E718 InitAI_EtecoonEscape_XPosition
 B3:E71E InitAI_EtecoonEscape_YPosition
 B3:E724 InitAI_EtecoonEscape_functionPointer

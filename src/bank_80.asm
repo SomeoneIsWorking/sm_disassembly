@@ -8557,6 +8557,8 @@ LoadFromLoadStation:
     ADC.W $000C,X                                                        ;80C493;
     STA.W SamusXPosition                                                 ;80C496;
     STA.W SamusPreviousXPosition                                         ;80C499;
+
+  .positioned:
     STZ.B DP_BG1XScroll                                                  ;80C49C;
     STZ.B DP_BG1YScroll                                                  ;80C49E;
     SEP #$20                                                             ;80C4A0;

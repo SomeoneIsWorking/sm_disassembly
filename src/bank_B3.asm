@@ -5671,6 +5671,8 @@ InitAI_EtecoonEscape:
     STZ.W Enemy.palette,X                                                ;B3E6F3;
     LDY.W Enemy.init0,X                                                  ;B3E6F6;
     LDA.W .XPosition,Y                                                   ;B3E6F9;
+
+  .storeX:
     STA.W Enemy.XPosition,X                                              ;B3E6FC;
     LDA.W .YPosition,Y                                                   ;B3E6FF;
     STA.W Enemy.YPosition,X                                              ;B3E702;

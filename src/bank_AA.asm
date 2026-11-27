@@ -6366,6 +6366,8 @@ InitAI_Torizo:
     LDA.W #ExtendedSpritemap_Torizo_Blank                                ;AAC8D7;
     STA.W Enemy.spritemap,X                                              ;AAC8DA;
     LDA.W TorizoInitial_XPosition,Y                                      ;AAC8DD;
+
+  .storeX:
     STA.W Enemy.XPosition,X                                              ;AAC8E0;
     LDA.W TorizoInitial_YPosition,Y                                      ;AAC8E3;
     STA.W Enemy.YPosition,X                                              ;AAC8E6;

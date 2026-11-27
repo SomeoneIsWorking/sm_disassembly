@@ -11102,6 +11102,8 @@ Load_Room_Header:
     STA.W RoomMapY                                                       ;82DE98;
     LDA.W $0004,X                                                        ;82DE9B;
     AND.W #$00FF                                                         ;82DE9E;
+
+  .storeWidth:
     STA.W RoomWidthScrolls                                               ;82DEA1;
     ASL                                                                  ;82DEA4;
     ASL                                                                  ;82DEA5;
@@ -12672,6 +12674,8 @@ CheckIfColoredDoorcapWasSpawned_SwitchDoorPLMInstruction:
     LDA.W RoomWidthBlocks                                                ;82E929;
     STA.W $4203                                                          ;82E92C;
     LDA.L DoorHeaders_doorcapXBlocks,X                                   ;82E92F;
+
+  .capX:
     REP #$20                                                             ;82E933;
     AND.W #$00FF                                                         ;82E935;
     CLC                                                                  ;82E938;
@@ -13024,6 +13028,7 @@ Load_Level_Scroll_and_CRE_Data:
     JSL.L Decompression_HardcodedDestination                             ;82EB19;
     dl DecompressedCRE                                                   ;82EB1D;
 
+  .scrolls:
 +   LDX.W RoomStatePointer                                               ;82EB20;
     LDY.W $000E,X                                                        ;82EB23;
     BPL .presetScrolls                                                   ;82EB26;

@@ -15479,6 +15479,8 @@ Execute_Door_ASM:
     PHK                                                                  ;8FE8B2;
     PLB                                                                  ;8FE8B3;
     PEA.W .return-1                                                      ;8FE8B4;
+
+  .jump:
     JMP.W (DP_Temp12)                                                    ;8FE8B7;
 
   .return:
