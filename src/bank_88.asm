@@ -861,7 +861,7 @@ Initialise_Special_Effects_for_New_Room:
     STA.B DP_BG2TilemapAddrSize                                          ;8883D8;
     LDA.B #$5A                                                           ;8883DA;
     STA.B DP_BG3TilemapAddrSize                                          ;8883DC;
-    STA.B DP_GameplayBG1TilemapAddrSize                                  ;8883DE;
+    STA.B DP_GameplayBG3TilemapAddrSize                                  ;8883DE;
     PLP                                                                  ;8883E0;
 
   .return:
@@ -9328,7 +9328,7 @@ Instruction_VideoMode_for_HUD_1:
 FXType_A_Rain:
     SEP #$20                                                             ;88D950;
     LDA.B #$5C                                                           ;88D952;
-    STA.B DP_GameplayBG1TilemapAddrSize                                  ;88D954;
+    STA.B DP_GameplayBG3TilemapAddrSize                                  ;88D954;
     REP #$20                                                             ;88D956;
     JSL.L Spawn_HDMAObject                                               ;88D958;
     db $43,$11                                                           ;88D95C;
@@ -9388,7 +9388,7 @@ PreInstruction_RainBG3Scroll:
 ;;     X: HDMA object index
     PHB                                                                  ;88D9A1;
     LDY.B #$5C                                                           ;88D9A2;
-    STY.B DP_GameplayBG1TilemapAddrSize                                  ;88D9A4;
+    STY.B DP_GameplayBG3TilemapAddrSize                                  ;88D9A4;
     LDA.W LayerBlending_Layer3Config                                     ;88D9A6;
     STA.W LayerBlending_Config                                           ;88D9A9;
     LDA.W TimeIsFrozenFlag                                               ;88D9AC;
@@ -9449,7 +9449,7 @@ PreInstruction_RainBG3Scroll:
 FXType_8_Spores:
     SEP #$20                                                             ;88DA11;
     LDA.B #$5C                                                           ;88DA13;
-    STA.B DP_GameplayBG1TilemapAddrSize                                  ;88DA15;
+    STA.B DP_GameplayBG3TilemapAddrSize                                  ;88DA15;
     REP #$20                                                             ;88DA17;
     JSL.L Spawn_HDMAObject                                               ;88DA19;
     db $42,$11                                                           ;88DA1D;
@@ -9489,7 +9489,7 @@ PreInstruction_Spores_BG3_Xsscroll:
 ;;     X: HDMA object index
     PHB                                                                  ;88DA47;
     LDY.B #$5C                                                           ;88DA48;
-    STY.B DP_GameplayBG1TilemapAddrSize                                  ;88DA4A;
+    STY.B DP_GameplayBG3TilemapAddrSize                                  ;88DA4A;
     LDA.W LayerBlending_Layer3Config                                     ;88DA4C;
     STA.W LayerBlending_Config                                           ;88DA4F;
     LDA.W TimeIsFrozenFlag                                               ;88DA52;
@@ -9598,7 +9598,7 @@ endif ; !FEATURE_KEEP_UNREFERENCED
 FXType_C_Fog:
     SEP #$20                                                             ;88DB08;
     LDA.B #$5C                                                           ;88DB0A;
-    STA.B DP_GameplayBG1TilemapAddrSize                                  ;88DB0C;
+    STA.B DP_GameplayBG3TilemapAddrSize                                  ;88DB0C;
     REP #$20                                                             ;88DB0E;
     JSL.L Spawn_HDMAObject                                               ;88DB10;
     db $43,$11                                                           ;88DB14;
@@ -9641,7 +9641,7 @@ PreInstruction_Fog_BG3Scroll:
 ;;     X: HDMA object index
     PHB                                                                  ;88DB36;
     LDY.B #$5C                                                           ;88DB37;
-    STY.B DP_GameplayBG1TilemapAddrSize                                  ;88DB39;
+    STY.B DP_GameplayBG3TilemapAddrSize                                  ;88DB39;
     LDA.W LayerBlending_Layer3Config                                     ;88DB3B;
     STA.W LayerBlending_Config                                           ;88DB3E;
     LDA.W TimeIsFrozenFlag                                               ;88DB41;

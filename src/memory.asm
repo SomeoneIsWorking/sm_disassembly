@@ -73,7 +73,7 @@ DP_Mosaic: skip 1 ; $57
 DP_BG1TilemapAddrSize: skip 1 ; $58
 DP_BG2TilemapAddrSize: skip 1 ; $59
 DP_BG3TilemapAddrSize: skip 1 ; $5A
-DP_GameplayBG1TilemapAddrSize: skip 1 ; $5B
+DP_GameplayBG3TilemapAddrSize: skip 1 ; $5B
 DP_BG4TilemapAddrSize: skip 1 ; $5C
 DP_BGTilesAddr: skip 2 ; $5D
 DP_Mode7Settings: skip 1 ; $5F

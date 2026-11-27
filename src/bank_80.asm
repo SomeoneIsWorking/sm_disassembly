@@ -3696,7 +3696,7 @@ Interrupt_Cmd6_MainGameplay_EndHUDDrawing:
     STA.W $2130                                                          ;8096AD;
     LDA.B DP_GameplayColorMathB                                          ;8096B0;
     STA.W $2131                                                          ;8096B2;
-    LDA.B DP_GameplayBG1TilemapAddrSize                                  ;8096B5;
+    LDA.B DP_GameplayBG3TilemapAddrSize                                  ;8096B5;
     STA.W $2109                                                          ;8096B7;
     LDA.B DP_GameplayMainScreenLayers                                    ;8096BA;
     STA.W $212C                                                          ;8096BC;
@@ -3798,7 +3798,7 @@ Interrupt_CmdE_Draygon_EndHUDDrawing:
 
 ; Compared to interrupt command 6, this one doesn't set the main screen layers
     SEP #$20                                                             ;809733;
-    LDA.B DP_GameplayBG1TilemapAddrSize                                  ;809735;
+    LDA.B DP_GameplayBG3TilemapAddrSize                                  ;809735;
     STA.W $2109                                                          ;809737;
     LDA.B DP_GameplayColorMathA                                          ;80973A;
     STA.W $2130                                                          ;80973C;

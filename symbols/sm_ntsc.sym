@@ -63,7 +63,7 @@
 00:0058 DP_BG1TilemapAddrSize
 00:0059 DP_BG2TilemapAddrSize
 00:005A DP_BG3TilemapAddrSize
-00:005B DP_GameplayBG1TilemapAddrSize
+00:005B DP_GameplayBG3TilemapAddrSize
 00:005C DP_BG4TilemapAddrSize
 00:005D DP_BGTilesAddr
 00:005F DP_Mode7Settings

@@ -186,10 +186,10 @@ Initialise_PPU_for_MessageBoxes:
     STA.W $2122                                                          ;858166;
     LDA.B DP_HDMAEnable                                                  ;858169;
     STA.L BackupOfHDMAChannelsDuringMessageBoxes                         ;85816B;
-    LDA.B DP_GameplayBG1TilemapAddrSize                                  ;85816F;
+    LDA.B DP_GameplayBG3TilemapAddrSize                                  ;85816F;
     STA.L BackupOfBG3TilemapBaseAddrSizeDuringMessageBoxes               ;858171;
     LDA.B #$58                                                           ;858175;
-    STA.B DP_GameplayBG1TilemapAddrSize                                  ;858177;
+    STA.B DP_GameplayBG3TilemapAddrSize                                  ;858177;
     LDA.B #$17                                                           ;858179;
     STA.B DP_GameplayMainScreenLayers                                    ;85817B;
     STZ.B DP_GameplayColorMathA                                          ;85817D;
@@ -868,7 +868,7 @@ Restore_PPU:
     STA.B DP_HDMAEnable                                                  ;85865A;
     STA.W $420C                                                          ;85865C;
     LDA.L BackupOfBG3TilemapBaseAddrSizeDuringMessageBoxes               ;85865F;
-    STA.B DP_GameplayBG1TilemapAddrSize                                  ;858663;
+    STA.B DP_GameplayBG3TilemapAddrSize                                  ;858663;
     LDA.B DP_MainScreenLayers                                            ;858665;
     STA.B DP_GameplayMainScreenLayers                                    ;858667;
     LDA.B DP_NextGameplayColorMathA                                      ;858669;
