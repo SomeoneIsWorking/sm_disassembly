@@ -43027,6 +43027,8 @@ A0:AD9F CheckIfEnemyCenterIsOnScreen_offScreen
 A0:ADA3 CheckIfEnemyCenterIsOverAPixelsOffScreen
 A0:ADE2 CheckIfEnemyCenterIsOverAPixelsOffScreen_offScreen
 A0:ADE7 CheckIfEnemyIsOnScreen
+A0:ADE8 CheckIfEnemyIsOnScreen_horizontal
+A0:AE1F CheckIfEnemyIsOnScreen_onScreen
 A0:AE24 CheckIfEnemyIsOnScreen_offScreen
 A0:AE29 DetermineDirectionOfSamusFromEnemy
 A0:AE43 DetermineDirectionOfSamusFromEnemy_notLeftNorRight

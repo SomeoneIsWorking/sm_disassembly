@@ -6168,6 +6168,8 @@ CheckIfEnemyIsOnScreen:
 ;; Returns:
 ;;     A/zero: 0/set if enemy center is on screen, 1/clear otherwise
     PHX                                                                  ;A0ADE7;
+
+  .horizontal:
     LDX.W EnemyIndex                                                     ;A0ADE8;
     LDA.W Enemy.XPosition,X                                              ;A0ADEB;
     CLC                                                                  ;A0ADEE;
@@ -6191,6 +6193,8 @@ CheckIfEnemyIsOnScreen:
     ADC.W #$00F8                                                         ;A0AE17;
     CMP.W Enemy.YPosition,X                                              ;A0AE1A;
     BMI .offScreen                                                       ;A0AE1D;
+
+  .onScreen:
     PLX                                                                  ;A0AE1F;
     LDA.W #$0000                                                         ;A0AE20;
     RTL                                                                  ;A0AE23;
