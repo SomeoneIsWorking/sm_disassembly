@@ -15447,6 +15447,8 @@ InstList_PLM_EnergyTank_1:
 InstList_PLM_EnergyTank_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E0B1;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E0B3;
+
+  .pickUp:
     dw Instruction_PLM_CollectHealth_EnergyTank,$0064                    ;84E0B6;
 
 InstList_PLM_EnergyTank_3:
@@ -15472,6 +15474,8 @@ InstList_PLM_MissileTank_1:
 InstList_PLM_MissileTank_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E0D6;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E0D8;
+
+  .pickUp:
     dw Instruction_PLM_CollectAmmo_MissileTank,$0005                     ;84E0DB;
 
 InstList_PLM_MissileTank_3:
@@ -15497,6 +15501,8 @@ InstList_PLM_SuperMissileTank_1:
 InstList_PLM_SuperMissileTank_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E0FB;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E0FD;
+
+  .pickUp:
     dw Instruction_PLM_CollectAmmo_SuperMissileTank,$0005                ;84E100;
 
 InstList_PLM_SuperMissileTank_3:
@@ -15522,6 +15528,8 @@ InstList_PLM_PowerBombTank_1:
 InstList_PLM_PowerBombTank_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E120;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E122;
+
+  .pickUp:
     dw Instruction_PLM_CollectAmmo_PowerBombTank,$0005                   ;84E125;
 
 InstList_PLM_PowerBombTank_3:
@@ -15549,6 +15557,8 @@ InstList_PLM_Bombs_1:
 InstList_PLM_Bombs_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E14D;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E14F;
+
+  .pickUp:
     dw Instruction_PLM_PickUpEquipment_DisplayMessageBox,$1000 : db $13  ;84E152;
 
 InstList_PLM_Bombs_3:
@@ -15576,6 +15586,8 @@ InstList_PLM_ChargeBeam_1:
 InstList_PLM_ChargeBeam_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E17B;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E17D;
+
+  .pickUp:
     dw Instruction_PLM_PickUpBeam_DisplayMessageBox,$1000 : db $0E       ;84E180;
 
 InstList_PLM_ChargeBeam_3:
@@ -15603,6 +15615,8 @@ InstList_PLM_IceBeam_1:
 InstList_PLM_IceBeam_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E1A9;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E1AB;
+
+  .pickUp:
     dw Instruction_PLM_PickUpBeam_DisplayMessageBox,$0002 : db $0F       ;84E1AE;
 
 InstList_PLM_IceBeam_3:
@@ -15630,6 +15644,8 @@ InstList_PLM_HiJumpBoots_1:
 InstList_PLM_HiJumpBoots_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E1D7;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E1D9;
+
+  .pickUp:
     dw Instruction_PLM_PickUpEquipment_DisplayMessageBox,$0100 : db $0B  ;84E1DC;
 
 InstList_PLM_HiJumpBoots_3:
@@ -15657,6 +15673,8 @@ InstList_PLM_SpeedBooster_1:
 InstList_PLM_SpeedBooster_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E205;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E207;
+
+  .pickUp:
     dw Instruction_PLM_PickUpEquipment_DisplayMessageBox,$2000 : db $0D  ;84E20A;
 
 InstList_PLM_SpeedBooster_3:
@@ -15684,6 +15702,8 @@ InstList_PLM_WaveBeam_1:
 InstList_PLM_WaveBeam_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E233;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E235;
+
+  .pickUp:
     dw Instruction_PLM_PickUpBeam_DisplayMessageBox,$0001 : db $10       ;84E238;
 
 InstList_PLM_WaveBeam_3:
@@ -15711,6 +15731,8 @@ InstList_PLM_Spazer_1:
 InstList_PLM_Spazer_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E261;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E263;
+
+  .pickUp:
     dw Instruction_PLM_PickUpBeam_DisplayMessageBox,$0004 : db $11       ;84E266;
 
 InstList_PLM_Spazer_3:
@@ -15738,6 +15760,8 @@ InstList_PLM_SpringBall_1:
 InstList_PLM_SpringBall_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E28F;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E291;
+
+  .pickUp:
     dw Instruction_PLM_PickUpEquipment_DisplayMessageBox,$0002 : db $08  ;84E294;
 
 InstList_PLM_SpringBall_3:
@@ -15772,6 +15796,8 @@ InstList_PLM_VariaSuit_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E2C1;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E2C3;
     dw Instruction_PLM_ClearChargeBeamCounter                            ;84E2C6;
+
+  .pickUp:
     dw Instruction_PLM_PickUpEquipment_DisplayMessageBox,$0001 : db $07  ;84E2C8;
     dw Instruction_PLM_CallFunctionInY                                   ;84E2CD;
     dl VariaSuit_Pickup                                                  ;84E2CF;
@@ -15802,6 +15828,8 @@ InstList_PLM_GravitySuit_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E2F6;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E2F8;
     dw Instruction_PLM_ClearChargeBeamCounter                            ;84E2FB;
+
+  .pickUp:
     dw Instruction_PLM_PickUpEquipment_DisplayMessageBox,$0020 : db $1A  ;84E2FD;
     dw Instruction_PLM_CallFunctionInY                                   ;84E302;
     dl GravitySuit_Pickup                                                ;84E304;
@@ -15831,6 +15859,8 @@ InstList_PLM_XrayScope_1:
 InstList_PLM_XrayScope_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E32B;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E32D;
+
+  .pickUp:
     dw Inst_PLM_PickUpEquipment_AddXrayToHUD_DisplayMessageBox,$8000     ;84E330;
 
 InstList_PLM_XrayScope_3:
@@ -15858,6 +15888,8 @@ InstList_PLM_PlasmaBeam_1:
 InstList_PLM_PlasmaBeam_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E358;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E35A;
+
+  .pickUp:
     dw Instruction_PLM_PickUpBeam_DisplayMessageBox,$0008 : db $12       ;84E35D;
 
 InstList_PLM_PlasmaBeam_3:
@@ -15885,6 +15917,8 @@ InstList_PLM_GrappleBeam_1:
 InstList_PLM_GrappleBeam_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E386;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E388;
+
+  .pickUp:
     dw Inst_PLM_PickUpEquipment_AddGrappleHUD_DisplayMessageBox,$4000    ;84E38B;
 
 InstList_PLM_GrappleBeam_3:
@@ -15912,6 +15946,8 @@ InstList_PLM_SpaceJump_1:
 InstList_PLM_SpaceJump_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E3B3;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E3B5;
+
+  .pickUp:
     dw Instruction_PLM_PickUpEquipment_DisplayMessageBox,$0200 : db $0C  ;84E3B8;
 
 InstList_PLM_SpaceJump_3:
@@ -15939,6 +15975,8 @@ InstList_PLM_ScrewAttack_1:
 InstList_PLM_ScrewAttack_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E3E1;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E3E3;
+
+  .pickUp:
     dw Instruction_PLM_PickUpEquipment_DisplayMessageBox,$0008 : db $0A  ;84E3E6;
 
 InstList_PLM_ScrewAttack_3:
@@ -15966,6 +16004,8 @@ InstList_PLM_MorphBall_1:
 InstList_PLM_MorphBall_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E40F;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E411;
+
+  .pickUp:
     dw Instruction_PLM_PickUpEquipment_DisplayMessageBox,$0004 : db $09  ;84E414;
 
 InstList_PLM_MorphBall_3:
@@ -15993,6 +16033,8 @@ InstList_PLM_ReserveTank_1:
 InstList_PLM_ReserveTank_2:
     dw Instruction_PLM_SetRoomArg_ItemCollected                          ;84E43D;
     dw Instruction_PLM_ClearMusicQueue_QueueMusicTrack : db $02          ;84E43F;
+
+  .pickUp:
     dw Instruction_PLM_CollectHealth_ReserveTank,$0064                   ;84E442;
 
 InstList_PLM_ReserveTank_3:
